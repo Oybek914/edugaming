@@ -1,0 +1,82 @@
+[
+ {
+  "id": "first",
+  "name": "First Step",
+  "desc": "Birinchi testni yakunlang",
+  "icon": "🌱",
+  "goal": 1,
+  "metric": "tests"
+ },
+ {
+  "id": "quiz10",
+  "name": "Brain Power",
+  "desc": "10 ta testni yakunlang",
+  "icon": "🧠",
+  "goal": 10,
+  "metric": "tests"
+ },
+ {
+  "id": "games10",
+  "name": "Game Master",
+  "desc": "10 ta o‘yin o‘ynang",
+  "icon": "🎮",
+  "goal": 10,
+  "metric": "games"
+ },
+ {
+  "id": "perfect",
+  "name": "Perfect Score",
+  "desc": "Testda 100% natija oling",
+  "icon": "💎",
+  "goal": 1,
+  "metric": "perfect"
+ },
+ {
+  "id": "streak",
+  "name": "Streak Master",
+  "desc": "7 kunlik faollikni belgilang",
+  "icon": "🔥",
+  "goal": 7,
+  "metric": "streak"
+ },
+ {
+  "id": "explorer",
+  "name": "Explorer",
+  "desc": "Barcha mini-o‘yinlarni sinab ko‘ring",
+  "icon": "🧭",
+  "goal": 7,
+  "metric": "uniqueGames"
+ },
+ {
+  "id": "duelist",
+  "name": "Duelist",
+  "desc": "5 ta duelda g‘alaba qozoning",
+  "icon": "⚔️",
+  "goal": 5,
+  "metric": "duelWins"
+ },
+ {
+  "id": "polyglot",
+  "name": "Polyglot",
+  "desc": "3 tilda placement test o‘ting",
+  "icon": "🌍",
+  "goal": 3,
+  "metric": "languages"
+ },
+ {
+  "id": "survivor",
+  "name": "Survivor",
+  "desc": "Survival Mode da 10 savoldan o‘ting",
+  "icon": "🛡️",
+  "goal": 10,
+  "metric": "survival"
+ },
+ {
+  "id": "collector",
+  "name": "Collector",
+  "desc": "50 ta so‘z o‘rganing",
+  "icon": "📚",
+  "goal": 50,
+  "metric": "words"
+ }
+]

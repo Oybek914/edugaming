@@ -1,0 +1,1136 @@
+[
+ {
+  "language": "en",
+  "word": "hello",
+  "meaning": "salom",
+  "level": "A1",
+  "example": "Hello, how are you?"
+ },
+ {
+  "language": "en",
+  "word": "goodbye",
+  "meaning": "xayr",
+  "level": "A1",
+  "example": "Goodbye, see you tomorrow."
+ },
+ {
+  "language": "en",
+  "word": "thank you",
+  "meaning": "rahmat",
+  "level": "A1",
+  "example": "Thank you very much."
+ },
+ {
+  "language": "en",
+  "word": "please",
+  "meaning": "iltimos",
+  "level": "A1",
+  "example": "Please sit down."
+ },
+ {
+  "language": "en",
+  "word": "water",
+  "meaning": "suv",
+  "level": "A1",
+  "example": "I drink water every day."
+ },
+ {
+  "language": "en",
+  "word": "bread",
+  "meaning": "non",
+  "level": "A1",
+  "example": "We buy fresh bread."
+ },
+ {
+  "language": "en",
+  "word": "house",
+  "meaning": "uy",
+  "level": "A1",
+  "example": "This is my house."
+ },
+ {
+  "language": "en",
+  "word": "school",
+  "meaning": "maktab",
+  "level": "A1",
+  "example": "I go to school every day."
+ },
+ {
+  "language": "en",
+  "word": "book",
+  "meaning": "kitob",
+  "level": "A1",
+  "example": "She reads a book."
+ },
+ {
+  "language": "en",
+  "word": "friend",
+  "meaning": "do'st",
+  "level": "A1",
+  "example": "He is my best friend."
+ },
+ {
+  "language": "en",
+  "word": "family",
+  "meaning": "oila",
+  "level": "A1",
+  "example": "I love my family."
+ },
+ {
+  "language": "en",
+  "word": "mother",
+  "meaning": "ona",
+  "level": "A1",
+  "example": "My mother cooks dinner."
+ },
+ {
+  "language": "en",
+  "word": "father",
+  "meaning": "ota",
+  "level": "A1",
+  "example": "My father works hard."
+ },
+ {
+  "language": "en",
+  "word": "brother",
+  "meaning": "aka/uka",
+  "level": "A1",
+  "example": "My brother plays football."
+ },
+ {
+  "language": "en",
+  "word": "sister",
+  "meaning": "opa/singil",
+  "level": "A1",
+  "example": "My sister is a student."
+ },
+ {
+  "language": "en",
+  "word": "teacher",
+  "meaning": "o'qituvchi",
+  "level": "A1",
+  "example": "The teacher is kind."
+ },
+ {
+  "language": "en",
+  "word": "student",
+  "meaning": "talaba/o'quvchi",
+  "level": "A1",
+  "example": "Every student has a book."
+ },
+ {
+  "language": "en",
+  "word": "city",
+  "meaning": "shahar",
+  "level": "A1",
+  "example": "Tashkent is a big city."
+ },
+ {
+  "language": "en",
+  "word": "street",
+  "meaning": "ko'cha",
+  "level": "A1",
+  "example": "The street is quiet."
+ },
+ {
+  "language": "en",
+  "word": "car",
+  "meaning": "mashina",
+  "level": "A1",
+  "example": "His car is red."
+ },
+ {
+  "language": "en",
+  "word": "cat",
+  "meaning": "mushuk",
+  "level": "A1",
+  "example": "The cat sleeps on the sofa."
+ },
+ {
+  "language": "en",
+  "word": "dog",
+  "meaning": "it",
+  "level": "A1",
+  "example": "The dog runs fast."
+ },
+ {
+  "language": "en",
+  "word": "apple",
+  "meaning": "olma",
+  "level": "A1",
+  "example": "I eat an apple."
+ },
+ {
+  "language": "en",
+  "word": "milk",
+  "meaning": "sut",
+  "level": "A1",
+  "example": "Milk is healthy."
+ },
+ {
+  "language": "en",
+  "word": "big",
+  "meaning": "katta",
+  "level": "A1",
+  "example": "It is a big table."
+ },
+ {
+  "language": "en",
+  "word": "small",
+  "meaning": "kichik",
+  "level": "A1",
+  "example": "A small bird sat here."
+ },
+ {
+  "language": "en",
+  "word": "good",
+  "meaning": "yaxshi",
+  "level": "A1",
+  "example": "This is a good idea."
+ },
+ {
+  "language": "en",
+  "word": "bad",
+  "meaning": "yomon",
+  "level": "A1",
+  "example": "The weather is bad."
+ },
+ {
+  "language": "en",
+  "word": "happy",
+  "meaning": "baxtli",
+  "level": "A1",
+  "example": "I am happy today."
+ },
+ {
+  "language": "en",
+  "word": "sad",
+  "meaning": "xafa",
+  "level": "A1",
+  "example": "Why are you sad?"
+ },
+ {
+  "language": "en",
+  "word": "red",
+  "meaning": "qizil",
+  "level": "A1",
+  "example": "The apple is red."
+ },
+ {
+  "language": "en",
+  "word": "blue",
+  "meaning": "ko'k",
+  "level": "A1",
+  "example": "The sky is blue."
+ },
+ {
+  "language": "en",
+  "word": "green",
+  "meaning": "yashil",
+  "level": "A1",
+  "example": "Grass is green."
+ },
+ {
+  "language": "en",
+  "word": "morning",
+  "meaning": "ertalab",
+  "level": "A1",
+  "example": "Good morning!"
+ },
+ {
+  "language": "en",
+  "word": "night",
+  "meaning": "tun",
+  "level": "A1",
+  "example": "Good night!"
+ },
+ {
+  "language": "en",
+  "word": "today",
+  "meaning": "bugun",
+  "level": "A1",
+  "example": "Today is Monday."
+ },
+ {
+  "language": "en",
+  "word": "tomorrow",
+  "meaning": "ertaga",
+  "level": "A1",
+  "example": "See you tomorrow."
+ },
+ {
+  "language": "en",
+  "word": "eat",
+  "meaning": "yemoq",
+  "level": "A1",
+  "example": "We eat lunch at noon."
+ },
+ {
+  "language": "en",
+  "word": "drink",
+  "meaning": "ichmoq",
+  "level": "A1",
+  "example": "Drink more water."
+ },
+ {
+  "language": "en",
+  "word": "sleep",
+  "meaning": "uxlamoq",
+  "level": "A1",
+  "example": "Children sleep early."
+ },
+ {
+  "language": "en",
+  "word": "run",
+  "meaning": "yugurmoq",
+  "level": "A1",
+  "example": "I run every morning."
+ },
+ {
+  "language": "en",
+  "word": "beautiful",
+  "meaning": "chiroyli",
+  "level": "A2",
+  "example": "What a beautiful day!"
+ },
+ {
+  "language": "en",
+  "word": "difficult",
+  "meaning": "qiyin",
+  "level": "A2",
+  "example": "This test is difficult."
+ },
+ {
+  "language": "en",
+  "word": "easy",
+  "meaning": "oson",
+  "level": "A2",
+  "example": "The task is easy."
+ },
+ {
+  "language": "en",
+  "word": "important",
+  "meaning": "muhim",
+  "level": "A2",
+  "example": "Sleep is important."
+ },
+ {
+  "language": "en",
+  "word": "language",
+  "meaning": "til",
+  "level": "A2",
+  "example": "English is a world language."
+ },
+ {
+  "language": "en",
+  "word": "travel",
+  "meaning": "sayohat qilmoq",
+  "level": "A2",
+  "example": "I love to travel."
+ },
+ {
+  "language": "en",
+  "word": "airport",
+  "meaning": "aeroport",
+  "level": "A2",
+  "example": "The airport is far from here."
+ },
+ {
+  "language": "en",
+  "word": "ticket",
+  "meaning": "chipta",
+  "level": "A2",
+  "example": "I bought a ticket online."
+ },
+ {
+  "language": "en",
+  "word": "weather",
+  "meaning": "ob-havo",
+  "level": "A2",
+  "example": "The weather is nice today."
+ },
+ {
+  "language": "en",
+  "word": "holiday",
+  "meaning": "bayram/ta'til",
+  "level": "A2",
+  "example": "Summer holiday is coming."
+ },
+ {
+  "language": "en",
+  "word": "kitchen",
+  "meaning": "oshxona",
+  "level": "A2",
+  "example": "Mom is in the kitchen."
+ },
+ {
+  "language": "en",
+  "word": "market",
+  "meaning": "bozor",
+  "level": "A2",
+  "example": "We go to the market on Sunday."
+ },
+ {
+  "language": "en",
+  "word": "doctor",
+  "meaning": "shifokor",
+  "level": "A2",
+  "example": "The doctor helped him."
+ },
+ {
+  "language": "en",
+  "word": "hospital",
+  "meaning": "kasalxona",
+  "level": "A2",
+  "example": "The hospital is near the park."
+ },
+ {
+  "language": "en",
+  "word": "library",
+  "meaning": "kutubxona",
+  "level": "A2",
+  "example": "I study in the library."
+ },
+ {
+  "language": "en",
+  "word": "homework",
+  "meaning": "uy vazifasi",
+  "level": "A2",
+  "example": "I finish my homework first."
+ },
+ {
+  "language": "en",
+  "word": "question",
+  "meaning": "savol",
+  "level": "A2",
+  "example": "I have a question."
+ },
+ {
+  "language": "en",
+  "word": "answer",
+  "meaning": "javob",
+  "level": "A2",
+  "example": "Write your answer here."
+ },
+ {
+  "language": "en",
+  "word": "remember",
+  "meaning": "esda saqlamoq",
+  "level": "A2",
+  "example": "Remember this word."
+ },
+ {
+  "language": "en",
+  "word": "forget",
+  "meaning": "unutmoq",
+  "level": "A2",
+  "example": "Don't forget your keys."
+ },
+ {
+  "language": "en",
+  "word": "choose",
+  "meaning": "tanlamoq",
+  "level": "A2",
+  "example": "Choose one option."
+ },
+ {
+  "language": "en",
+  "word": "borrow",
+  "meaning": "qarz olmoq",
+  "level": "A2",
+  "example": "Can I borrow a pen?"
+ },
+ {
+  "language": "en",
+  "word": "knowledge",
+  "meaning": "bilim",
+  "level": "B1",
+  "example": "Knowledge is power."
+ },
+ {
+  "language": "en",
+  "word": "adventure",
+  "meaning": "sarguzasht",
+  "level": "B1",
+  "example": "Learning is an adventure."
+ },
+ {
+  "language": "en",
+  "word": "experience",
+  "meaning": "tajriba",
+  "level": "B1",
+  "example": "She has a lot of experience."
+ },
+ {
+  "language": "en",
+  "word": "opportunity",
+  "meaning": "imkoniyat",
+  "level": "B1",
+  "example": "This is a great opportunity."
+ },
+ {
+  "language": "en",
+  "word": "environment",
+  "meaning": "atrof-muhit",
+  "level": "B1",
+  "example": "We must protect the environment."
+ },
+ {
+  "language": "en",
+  "word": "improve",
+  "meaning": "yaxshilamoq",
+  "level": "B1",
+  "example": "I want to improve my English."
+ },
+ {
+  "language": "en",
+  "word": "achieve",
+  "meaning": "erishmoq",
+  "level": "B1",
+  "example": "You can achieve your goals."
+ },
+ {
+  "language": "en",
+  "word": "decision",
+  "meaning": "qaror",
+  "level": "B1",
+  "example": "It was a difficult decision."
+ },
+ {
+  "language": "en",
+  "word": "solution",
+  "meaning": "yechim",
+  "level": "B1",
+  "example": "We found a solution."
+ },
+ {
+  "language": "en",
+  "word": "challenge",
+  "meaning": "qiyinchilik/sinov",
+  "level": "B1",
+  "example": "Every challenge makes you stronger."
+ },
+ {
+  "language": "en",
+  "word": "confident",
+  "meaning": "ishonchli",
+  "level": "B1",
+  "example": "Be confident when you speak."
+ },
+ {
+  "language": "en",
+  "word": "curious",
+  "meaning": "qiziquvchan",
+  "level": "B1",
+  "example": "Children are curious."
+ },
+ {
+  "language": "en",
+  "word": "generous",
+  "meaning": "saxiy",
+  "level": "B1",
+  "example": "He is very generous."
+ },
+ {
+  "language": "en",
+  "word": "honest",
+  "meaning": "halol/rost so'z",
+  "level": "B1",
+  "example": "Be honest with me."
+ },
+ {
+  "language": "en",
+  "word": "patient",
+  "meaning": "sabrli",
+  "level": "B1",
+  "example": "A good teacher is patient."
+ },
+ {
+  "language": "en",
+  "word": "reliable",
+  "meaning": "ishonchli (tayanchli)",
+  "level": "B1",
+  "example": "She is a reliable friend."
+ },
+ {
+  "language": "en",
+  "word": "schedule",
+  "meaning": "jadval",
+  "level": "B1",
+  "example": "Check the schedule."
+ },
+ {
+  "language": "en",
+  "word": "deadline",
+  "meaning": "oxirgi muddat",
+  "level": "B1",
+  "example": "The deadline is Friday."
+ },
+ {
+  "language": "en",
+  "word": "manage",
+  "meaning": "boshqarmoq",
+  "level": "B1",
+  "example": "She manages a small team."
+ },
+ {
+  "language": "en",
+  "word": "prefer",
+  "meaning": "afzal ko'rmoq",
+  "level": "B1",
+  "example": "I prefer tea to coffee."
+ },
+ {
+  "language": "en",
+  "word": "achievement",
+  "meaning": "yutuq",
+  "level": "B2",
+  "example": "Winning was a great achievement."
+ },
+ {
+  "language": "en",
+  "word": "available",
+  "meaning": "mavjud",
+  "level": "B2",
+  "example": "Is this seat available?"
+ },
+ {
+  "language": "en",
+  "word": "benefit",
+  "meaning": "foyda",
+  "level": "B2",
+  "example": "Reading has many benefits."
+ },
+ {
+  "language": "en",
+  "word": "consider",
+  "meaning": "o'ylab ko'rmoq",
+  "level": "B2",
+  "example": "Please consider my offer."
+ },
+ {
+  "language": "en",
+  "word": "efficient",
+  "meaning": "samarali",
+  "level": "B2",
+  "example": "This method is efficient."
+ },
+ {
+  "language": "en",
+  "word": "essential",
+  "meaning": "zarur",
+  "level": "B2",
+  "example": "Water is essential for life."
+ },
+ {
+  "language": "en",
+  "word": "influence",
+  "meaning": "ta'sir",
+  "level": "B2",
+  "example": "Music has a strong influence."
+ },
+ {
+  "language": "en",
+  "word": "maintain",
+  "meaning": "saqlab qolmoq",
+  "level": "B2",
+  "example": "Maintain a healthy lifestyle."
+ },
+ {
+  "language": "en",
+  "word": "potential",
+  "meaning": "salohiyat",
+  "level": "B2",
+  "example": "He has great potential."
+ },
+ {
+  "language": "en",
+  "word": "reputation",
+  "meaning": "obro'",
+  "level": "B2",
+  "example": "The company has a good reputation."
+ },
+ {
+  "language": "en",
+  "word": "significant",
+  "meaning": "muhim/sezilarli",
+  "level": "B2",
+  "example": "A significant change occurred."
+ },
+ {
+  "language": "en",
+  "word": "sustainable",
+  "meaning": "barqaror",
+  "level": "B2",
+  "example": "We need sustainable energy."
+ },
+ {
+  "language": "en",
+  "word": "ambiguous",
+  "meaning": "noaniq",
+  "level": "C1",
+  "example": "The answer was ambiguous."
+ },
+ {
+  "language": "en",
+  "word": "comprehensive",
+  "meaning": "keng qamrovli",
+  "level": "C1",
+  "example": "A comprehensive report."
+ },
+ {
+  "language": "en",
+  "word": "inevitable",
+  "meaning": "muqarrar",
+  "level": "C1",
+  "example": "Change is inevitable."
+ },
+ {
+  "language": "en",
+  "word": "meticulous",
+  "meaning": "puxta/sinchkov",
+  "level": "C1",
+  "example": "He is meticulous about details."
+ },
+ {
+  "language": "en",
+  "word": "resilient",
+  "meaning": "chidamli",
+  "level": "C1",
+  "example": "Children are often resilient."
+ },
+ {
+  "language": "en",
+  "word": "substantial",
+  "meaning": "sezilarli/katta",
+  "level": "C1",
+  "example": "A substantial improvement."
+ },
+ {
+  "language": "en",
+  "word": "undermine",
+  "meaning": "puchaytirmoq",
+  "level": "C1",
+  "example": "Doubt can undermine progress."
+ },
+ {
+  "language": "en",
+  "word": "versatile",
+  "meaning": "ko'p qirrali",
+  "level": "C1",
+  "example": "A versatile player."
+ },
+ {
+  "language": "ru",
+  "word": "привет",
+  "meaning": "salom",
+  "level": "A1",
+  "example": "Привет, как дела?"
+ },
+ {
+  "language": "ru",
+  "word": "спасибо",
+  "meaning": "rahmat",
+  "level": "A1",
+  "example": "Большое спасибо!"
+ },
+ {
+  "language": "ru",
+  "word": "пожалуйста",
+  "meaning": "iltimos / marhamat",
+  "level": "A1",
+  "example": "Пожалуйста, садитесь."
+ },
+ {
+  "language": "ru",
+  "word": "вода",
+  "meaning": "suv",
+  "level": "A1",
+  "example": "Я пью воду."
+ },
+ {
+  "language": "ru",
+  "word": "хлеб",
+  "meaning": "non",
+  "level": "A1",
+  "example": "Свежий хлеб вкусный."
+ },
+ {
+  "language": "ru",
+  "word": "дом",
+  "meaning": "uy",
+  "level": "A1",
+  "example": "Это мой дом."
+ },
+ {
+  "language": "ru",
+  "word": "школа",
+  "meaning": "maktab",
+  "level": "A1",
+  "example": "Я хожу в школу."
+ },
+ {
+  "language": "ru",
+  "word": "книга",
+  "meaning": "kitob",
+  "level": "A1",
+  "example": "Она читает книгу."
+ },
+ {
+  "language": "ru",
+  "word": "друг",
+  "meaning": "do'st",
+  "level": "A1",
+  "example": "Он мой друг."
+ },
+ {
+  "language": "ru",
+  "word": "семья",
+  "meaning": "oila",
+  "level": "A1",
+  "example": "Моя семья большая."
+ },
+ {
+  "language": "ru",
+  "word": "город",
+  "meaning": "shahar",
+  "level": "A1",
+  "example": "Ташкент — большой город."
+ },
+ {
+  "language": "ru",
+  "word": "улица",
+  "meaning": "ko'cha",
+  "level": "A1",
+  "example": "Улица тихая."
+ },
+ {
+  "language": "ru",
+  "word": "учитель",
+  "meaning": "o'qituvchi",
+  "level": "A1",
+  "example": "Учитель добрый."
+ },
+ {
+  "language": "ru",
+  "word": "красивый",
+  "meaning": "chiroyli",
+  "level": "A2",
+  "example": "Какой красивый день!"
+ },
+ {
+  "language": "ru",
+  "word": "трудный",
+  "meaning": "qiyin",
+  "level": "A2",
+  "example": "Это трудный вопрос."
+ },
+ {
+  "language": "ru",
+  "word": "дорога",
+  "meaning": "yo'l",
+  "level": "A2",
+  "example": "Дорога была длинной."
+ },
+ {
+  "language": "ru",
+  "word": "погода",
+  "meaning": "ob-havo",
+  "level": "A2",
+  "example": "Сегодня хорошая погода."
+ },
+ {
+  "language": "ru",
+  "word": "вокзал",
+  "meaning": "vokzal",
+  "level": "A2",
+  "example": "Поезд прибыл на вокзал."
+ },
+ {
+  "language": "ru",
+  "word": "магазин",
+  "meaning": "do'kon",
+  "level": "A2",
+  "example": "Магазин открыт до девяти."
+ },
+ {
+  "language": "ru",
+  "word": "работа",
+  "meaning": "ish",
+  "level": "A2",
+  "example": "Моя работа мне нравится."
+ },
+ {
+  "language": "ru",
+  "word": "знание",
+  "meaning": "bilim",
+  "level": "B1",
+  "example": "Знание — сила."
+ },
+ {
+  "language": "ru",
+  "word": "путешествие",
+  "meaning": "sayohat",
+  "level": "B1",
+  "example": "Это было долгое путешествие."
+ },
+ {
+  "language": "ru",
+  "word": "возможность",
+  "meaning": "imkoniyat",
+  "level": "B1",
+  "example": "У нас есть возможность."
+ },
+ {
+  "language": "ru",
+  "word": "решение",
+  "meaning": "qaror",
+  "level": "B1",
+  "example": "Это важное решение."
+ },
+ {
+  "language": "ru",
+  "word": "опыт",
+  "meaning": "tajriba",
+  "level": "B1",
+  "example": "У неё большой опыт."
+ },
+ {
+  "language": "ru",
+  "word": "достижение",
+  "meaning": "yutuq",
+  "level": "B2",
+  "example": "Это большое достижение."
+ },
+ {
+  "language": "ru",
+  "word": "окружающая среда",
+  "meaning": "atrof-muhit",
+  "level": "B2",
+  "example": "Берегите окружающую среду."
+ },
+ {
+  "language": "kk",
+  "word": "сәлем",
+  "meaning": "salom",
+  "level": "A1",
+  "example": "Сәлем, қалың қалай?"
+ },
+ {
+  "language": "kk",
+  "word": "рахмет",
+  "meaning": "rahmat",
+  "level": "A1",
+  "example": "Көп рахмет!"
+ },
+ {
+  "language": "kk",
+  "word": "су",
+  "meaning": "suv",
+  "level": "A1",
+  "example": "Мен су ішемін."
+ },
+ {
+  "language": "kk",
+  "word": "нан",
+  "meaning": "non",
+  "level": "A1",
+  "example": "Нан өте дәмді."
+ },
+ {
+  "language": "kk",
+  "word": "үй",
+  "meaning": "uy",
+  "level": "A1",
+  "example": "Бұл менің үйім."
+ },
+ {
+  "language": "kk",
+  "word": "мектеп",
+  "meaning": "maktab",
+  "level": "A1",
+  "example": "Мен мектепке барамын."
+ },
+ {
+  "language": "kk",
+  "word": "кітап",
+  "meaning": "kitob",
+  "level": "A1",
+  "example": "Ол кітап оқиды."
+ },
+ {
+  "language": "kk",
+  "word": "дос",
+  "meaning": "do'st",
+  "level": "A1",
+  "example": "Ол менің досым."
+ },
+ {
+  "language": "kk",
+  "word": "отбасы",
+  "meaning": "oila",
+  "level": "A1",
+  "example": "Менің отбасым үлкен."
+ },
+ {
+  "language": "kk",
+  "word": "қала",
+  "meaning": "shahar",
+  "level": "A1",
+  "example": "Астана — үлкен қала."
+ },
+ {
+  "language": "kk",
+  "word": "мұғалім",
+  "meaning": "o'qituvchi",
+  "level": "A1",
+  "example": "Мұғалім мейірімді."
+ },
+ {
+  "language": "kk",
+  "word": "әдемі",
+  "meaning": "chiroyli",
+  "level": "A2",
+  "example": "Қандай әдемі күн!"
+ },
+ {
+  "language": "kk",
+  "word": "қиын",
+  "meaning": "qiyin",
+  "level": "A2",
+  "example": "Бұл тапсырма қиын."
+ },
+ {
+  "language": "kk",
+  "word": "жеңіл",
+  "meaning": "oson",
+  "level": "A2",
+  "example": "Сабақ жеңіл болды."
+ },
+ {
+  "language": "kk",
+  "word": "білім",
+  "meaning": "bilim",
+  "level": "B1",
+  "example": "Білім — күш."
+ },
+ {
+  "language": "kk",
+  "word": "саяхат",
+  "meaning": "sayohat",
+  "level": "B1",
+  "example": "Біз саяхатқа шықтық."
+ },
+ {
+  "language": "kk",
+  "word": "мүмкіндік",
+  "meaning": "imkoniyat",
+  "level": "B1",
+  "example": "Бұл жақсы мүмкіндік."
+ },
+ {
+  "language": "kk",
+  "word": "табыс",
+  "meaning": "muvaffaqiyat",
+  "level": "B2",
+  "example": "Табысқа еңбекпен жетесің."
+ },
+ {
+  "language": "uz",
+  "word": "salom",
+  "meaning": "hello",
+  "level": "A1",
+  "example": "Salom, yaxshimisiz?"
+ },
+ {
+  "language": "uz",
+  "word": "rahmat",
+  "meaning": "thank you",
+  "level": "A1",
+  "example": "Katta rahmat!"
+ },
+ {
+  "language": "uz",
+  "word": "non",
+  "meaning": "bread",
+  "level": "A1",
+  "example": "Issiq non juda mazali."
+ },
+ {
+  "language": "uz",
+  "word": "suv",
+  "meaning": "water",
+  "level": "A1",
+  "example": "Men suv ichaman."
+ },
+ {
+  "language": "uz",
+  "word": "maktab",
+  "meaning": "school",
+  "level": "A1",
+  "example": "Men maktabga boraman."
+ },
+ {
+  "language": "uz",
+  "word": "kitob",
+  "meaning": "book",
+  "level": "A1",
+  "example": "U kitob o'qiydi."
+ },
+ {
+  "language": "uz",
+  "word": "do'st",
+  "meaning": "friend",
+  "level": "A1",
+  "example": "U mening do'stim."
+ },
+ {
+  "language": "uz",
+  "word": "oila",
+  "meaning": "family",
+  "level": "A1",
+  "example": "Mening oilam katta."
+ },
+ {
+  "language": "uz",
+  "word": "shahar",
+  "meaning": "city",
+  "level": "A1",
+  "example": "Toshkent katta shahar."
+ },
+ {
+  "language": "uz",
+  "word": "chiroyli",
+  "meaning": "beautiful",
+  "level": "A2",
+  "example": "Bugun havo chiroyli."
+ },
+ {
+  "language": "uz",
+  "word": "bilim",
+  "meaning": "knowledge",
+  "level": "B1",
+  "example": "Bilim — eng katta boylik."
+ },
+ {
+  "language": "uz",
+  "word": "sayohat",
+  "meaning": "journey",
+  "level": "B1",
+  "example": "Biz sayohatga chiqdik."
+ },
+ {
+  "language": "uz",
+  "word": "mehmondo'st",
+  "meaning": "hospitable",
+  "level": "B2",
+  "example": "O'zbeklar mehmondo'st xalq."
+ },
+ {
+  "language": "uz",
+  "word": "qadriyat",
+  "meaning": "value",
+  "level": "B2",
+  "example": "Oila — eng katta qadriyat."
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "id": "memory",
+  "name": "Memory Match",
+  "category": "Memory",
+  "icon": "🧠",
+  "color": "from-pink-500 to-rose-600",
+  "desc": "So‘z va tarjimani juftlab toping. Xotirani kuchaytiradi.",
+  "image": "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&w=400&q=60",
+  "sort": 0
+ },
+ {
+  "id": "word",
+  "name": "Word Hunter",
+  "category": "Words",
+  "icon": "🔤",
+  "color": "from-sky-500 to-cyan-600",
+  "desc": "Harflar orasidan yashiringan so‘zni toping.",
+  "image": "https://images.unsplash.com/photo-1456513080080-7e9e8c641b93?auto=format&fit=crop&w=400&q=60",
+  "sort": 1
+ },
+ {
+  "id": "word-battle",
+  "name": "Word Battle",
+  "category": "Words",
+  "icon": "⚔️",
+  "color": "from-rose-500 to-red-600",
+  "desc": "Tezkor so‘z jangi. Kim oldin to‘g‘ri topsa — g‘olib.",
+  "sort": 2
+ },
+ {
+  "id": "sentence",
+  "name": "Sentence Builder",
+  "category": "Words",
+  "icon": "📝",
+  "color": "from-teal-500 to-emerald-600",
+  "desc": "Aralash so‘zlardan to‘g‘ri gap tuzing.",
+  "sort": 3
+ },
+ {
+  "id": "speed-quiz",
+  "name": "Speed Quiz",
+  "category": "Quiz",
+  "icon": "⏱️",
+  "color": "from-cyan-500 to-blue-600",
+  "desc": "Vaqtga qarshi test. Har soniya muhim.",
+  "sort": 4
+ },
+ {
+  "id": "quiz",
+  "name": "Quiz Arena",
+  "category": "Quiz",
+  "icon": "🏆",
+  "color": "from-blue-600 to-indigo-600",
+  "desc": "Aralash savollar bilan bilimingizni sinang.",
+  "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&q=60",
+  "sort": 5
+ },
+ {
+  "id": "listening",
+  "name": "Listening Challenge",
+  "category": "Audio",
+  "icon": "🎧",
+  "color": "from-indigo-500 to-blue-700",
+  "desc": "Eshitib so‘z yoki gapni toping.",
+  "sort": 6
+ },
+ {
+  "id": "typing",
+  "name": "Typing Race",
+  "category": "Skill",
+  "icon": "⌨️",
+  "color": "from-fuchsia-500 to-purple-600",
+  "desc": "Tez va aniq yozish mashqi.",
+  "image": "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=400&q=60",
+  "sort": 7
+ },
+ {
+  "id": "survival",
+  "name": "Survival Mode",
+  "category": "Challenge",
+  "icon": "🔥",
+  "color": "from-orange-500 to-red-600",
+  "desc": "Ketma-ket savollar. Xato — o‘yin tugaydi.",
+  "sort": 8
+ },
+ {
+  "id": "boss",
+  "name": "Boss Battle",
+  "category": "Challenge",
+  "icon": "👹",
+  "color": "from-purple-600 to-violet-800",
+  "desc": "Yakuniy sinov. 3 bosqichli boss.",
+  "sort": 9
+ }
+]

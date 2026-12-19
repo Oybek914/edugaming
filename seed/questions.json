@@ -1,0 +1,2681 @@
+[
+ {
+  "id": 1,
+  "subject": "english",
+  "q": {
+   "uz": "“Men har kuni maktabga boraman” gapining inglizchasi qaysi?",
+   "en": "Which sentence means “I go to school every day”?",
+   "ru": "Какое предложение означает «Я хожу в школу каждый день»?",
+   "kk": "«Мен күнде мектепке барамын» сөйлемі қайсы?"
+  },
+  "a": [
+   "I go to school every day.",
+   "I am go school every day.",
+   "I goes to school every day.",
+   "I going to school every day."
+  ],
+  "correct": 0,
+  "explain": "Present Simple: I + verb (go).",
+  "level": "easy"
+ },
+ {
+  "id": 2,
+  "subject": "english",
+  "q": {
+   "uz": "“Beautiful” so‘zining ma’nosi nima?",
+   "en": "What does “beautiful” mean?",
+   "ru": "Что означает слово “beautiful”?",
+   "kk": "“Beautiful” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "Tez",
+   "Chiroyli",
+   "Katta",
+   "Qiyin"
+  ],
+  "correct": 1,
+  "explain": "Beautiful — chiroyli.",
+  "level": "easy"
+ },
+ {
+  "id": 3,
+  "subject": "math",
+  "q": {
+   "uz": "12 × 8 nechaga teng?",
+   "en": "What is 12 × 8?",
+   "ru": "Сколько будет 12 × 8?",
+   "kk": "12 × 8 қанша болады?"
+  },
+  "a": [
+   "86",
+   "92",
+   "96",
+   "108"
+  ],
+  "correct": 2,
+  "explain": "12 × 8 = 96.",
+  "level": "easy"
+ },
+ {
+  "id": 4,
+  "subject": "math",
+  "q": {
+   "uz": "144 ÷ 12 nechaga teng?",
+   "en": "What is 144 ÷ 12?",
+   "ru": "Сколько будет 144 ÷ 12?",
+   "kk": "144 ÷ 12 қанша?"
+  },
+  "a": [
+   "10",
+   "11",
+   "12",
+   "14"
+  ],
+  "correct": 2,
+  "explain": "144 ÷ 12 = 12.",
+  "level": "easy"
+ },
+ {
+  "id": 5,
+  "subject": "informatics",
+  "q": {
+   "uz": "HTML nima uchun ishlatiladi?",
+   "en": "What is HTML used for?",
+   "ru": "Для чего используется HTML?",
+   "kk": "HTML не үшін қолданылады?"
+  },
+  "a": [
+   "Ma’lumotlar bazasi",
+   "Veb-sahifa tuzilishi",
+   "Operatsion tizim",
+   "Video montaj"
+  ],
+  "correct": 1,
+  "explain": "HTML web sahifaning tuzilishini belgilaydi.",
+  "level": "easy"
+ },
+ {
+  "id": 6,
+  "subject": "informatics",
+  "q": {
+   "uz": "JavaScript’da o‘zgaruvchi e’lon qilish kalit so‘zi qaysi?",
+   "en": "Which keyword declares a variable in JavaScript?",
+   "ru": "Какое ключевое слово объявляет переменную в JavaScript?",
+   "kk": "JavaScript тілінде айнымалыны қай сөзбен жариялайды?"
+  },
+  "a": [
+   "style",
+   "const",
+   "<div>",
+   "returning"
+  ],
+  "correct": 1,
+  "explain": "const — o‘zgarmas bog‘lanishli o‘zgaruvchi e’lon qiladi.",
+  "level": "easy"
+ },
+ {
+  "id": 7,
+  "subject": "logic",
+  "q": {
+   "uz": "2, 4, 8, 16, ... Keyingi son?",
+   "en": "2, 4, 8, 16, ... What comes next?",
+   "ru": "2, 4, 8, 16, ... Следующее число?",
+   "kk": "2, 4, 8, 16, ... Келесі сан?"
+  },
+  "a": [
+   "18",
+   "24",
+   "30",
+   "32"
+  ],
+  "correct": 3,
+  "explain": "Har safar 2 ga ko‘paytiriladi.",
+  "level": "easy"
+ },
+ {
+  "id": 8,
+  "subject": "logic",
+  "q": {
+   "uz": "Qaysi biri ortiqcha: olma, nok, sabzi, shaftoli?",
+   "en": "Which is the odd one out: apple, pear, carrot, peach?",
+   "ru": "Что лишнее: яблоко, груша, морковь, персик?",
+   "kk": "Қайсысы артық: алма, алмұрт, сәбіз, шабдалы?"
+  },
+  "a": [
+   "Olma",
+   "Nok",
+   "Sabzi",
+   "Shaftoli"
+  ],
+  "correct": 2,
+  "explain": "Sabzi — sabzavot, qolganlari meva.",
+  "level": "easy"
+ },
+ {
+  "id": 9,
+  "subject": "english",
+  "q": {
+   "uz": "“She ___ to the gym every morning.”",
+   "en": "“She ___ to the gym every morning.”",
+   "ru": "“She ___ to the gym every morning.”",
+   "kk": "“She ___ to the gym every morning.”"
+  },
+  "a": [
+   "go",
+   "goes",
+   "going",
+   "gone"
+  ],
+  "correct": 1,
+  "explain": "He/She/It + verb + s/es.",
+  "level": "easy"
+ },
+ {
+  "id": 10,
+  "subject": "english",
+  "q": {
+   "uz": "“Book” so‘zining ko‘plik shakli?",
+   "en": "What is the plural of “book”?",
+   "ru": "Множественное число слова “book”?",
+   "kk": "“Book” сөзінің көпше түрі?"
+  },
+  "a": [
+   "books",
+   "bookes",
+   "bookies",
+   "book"
+  ],
+  "correct": 0,
+  "explain": "Oddiy ko‘plik: +s.",
+  "level": "easy"
+ },
+ {
+  "id": 1000,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“hello” so‘zining ma’nosi nima?",
+   "en": "What does “hello” mean?",
+   "ru": "Что означает слово “hello”?",
+   "kk": "“hello” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "salom",
+   "erishmoq",
+   "ko'p qirrali",
+   "yomon"
+  ],
+  "correct": 0,
+  "explain": "hello — salom."
+ },
+ {
+  "id": 1001,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“thank you” so‘zining ma’nosi nima?",
+   "en": "What does “thank you” mean?",
+   "ru": "Что означает слово “thank you”?",
+   "kk": "“thank you” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "muqarrar",
+   "rahmat",
+   "it",
+   "xafa"
+  ],
+  "correct": 1,
+  "explain": "thank you — rahmat."
+ },
+ {
+  "id": 1002,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“water” so‘zining ma’nosi nima?",
+   "en": "What does “water” mean?",
+   "ru": "Что означает слово “water”?",
+   "kk": "“water” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "suv",
+   "yutuq",
+   "shahar",
+   "ob-havo"
+  ],
+  "correct": 0,
+  "explain": "water — suv."
+ },
+ {
+  "id": 1003,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“house” so‘zining ma’nosi nima?",
+   "en": "What does “house” mean?",
+   "ru": "Что означает слово “house”?",
+   "kk": "“house” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "uy",
+   "tun",
+   "keng qamrovli",
+   "qiyinchilik"
+  ],
+  "correct": 0,
+  "explain": "house — uy."
+ },
+ {
+  "id": 1004,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“book” so‘zining ma’nosi nima?",
+   "en": "What does “book” mean?",
+   "ru": "Что означает слово “book”?",
+   "kk": "“book” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "kichik",
+   "qaror",
+   "kitob",
+   "saqlab qolmoq"
+  ],
+  "correct": 2,
+  "explain": "book — kitob."
+ },
+ {
+  "id": 1005,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“family” so‘zining ma’nosi nima?",
+   "en": "What does “family” mean?",
+   "ru": "Что означает слово “family”?",
+   "kk": "“family” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "shahar",
+   "oila",
+   "tun",
+   "ko'k"
+  ],
+  "correct": 1,
+  "explain": "family — oila."
+ },
+ {
+  "id": 1006,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“father” so‘zining ma’nosi nima?",
+   "en": "What does “father” mean?",
+   "ru": "Что означает слово “father”?",
+   "kk": "“father” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "jadval",
+   "ishonchli",
+   "ota",
+   "javob"
+  ],
+  "correct": 2,
+  "explain": "father — ota."
+ },
+ {
+  "id": 1007,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“sister” so‘zining ma’nosi nima?",
+   "en": "What does “sister” mean?",
+   "ru": "Что означает слово “sister”?",
+   "kk": "“sister” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "oila",
+   "mashina",
+   "opa",
+   "puchaytirmoq"
+  ],
+  "correct": 2,
+  "explain": "sister — opa."
+ },
+ {
+  "id": 1008,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“student” so‘zining ma’nosi nima?",
+   "en": "What does “student” mean?",
+   "ru": "Что означает слово “student”?",
+   "kk": "“student” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "o'qituvchi",
+   "obro'",
+   "oxirgi muddat",
+   "talaba"
+  ],
+  "correct": 3,
+  "explain": "student — talaba."
+ },
+ {
+  "id": 1009,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“street” so‘zining ma’nosi nima?",
+   "en": "What does “street” mean?",
+   "ru": "Что означает слово “street”?",
+   "kk": "“street” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "ko'cha",
+   "suv",
+   "saqlab qolmoq",
+   "chipta"
+  ],
+  "correct": 0,
+  "explain": "street — ko'cha."
+ },
+ {
+  "id": 1010,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“cat” so‘zining ma’nosi nima?",
+   "en": "What does “cat” mean?",
+   "ru": "Что означает слово “cat”?",
+   "kk": "“cat” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "chiroyli",
+   "ob-havo",
+   "savol",
+   "mushuk"
+  ],
+  "correct": 3,
+  "explain": "cat — mushuk."
+ },
+ {
+  "id": 1011,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“apple” so‘zining ma’nosi nima?",
+   "en": "What does “apple” mean?",
+   "ru": "Что означает слово “apple”?",
+   "kk": "“apple” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "chidamli",
+   "aka",
+   "olma",
+   "oshxona"
+  ],
+  "correct": 2,
+  "explain": "apple — olma."
+ },
+ {
+  "id": 1012,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“big” so‘zining ma’nosi nima?",
+   "en": "What does “big” mean?",
+   "ru": "Что означает слово “big”?",
+   "kk": "“big” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "unutmoq",
+   "katta",
+   "iltimos",
+   "ertaga"
+  ],
+  "correct": 1,
+  "explain": "big — katta."
+ },
+ {
+  "id": 1013,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“good” so‘zining ma’nosi nima?",
+   "en": "What does “good” mean?",
+   "ru": "Что означает слово “good”?",
+   "kk": "“good” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "yaxshi",
+   "qiziquvchan",
+   "chidamli",
+   "unutmoq"
+  ],
+  "correct": 0,
+  "explain": "good — yaxshi."
+ },
+ {
+  "id": 1014,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“happy” so‘zining ma’nosi nima?",
+   "en": "What does “happy” mean?",
+   "ru": "Что означает слово “happy”?",
+   "kk": "“happy” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "halol",
+   "samarali",
+   "oson",
+   "baxtli"
+  ],
+  "correct": 3,
+  "explain": "happy — baxtli."
+ },
+ {
+  "id": 1015,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“red” so‘zining ma’nosi nima?",
+   "en": "What does “red” mean?",
+   "ru": "Что означает слово “red”?",
+   "kk": "“red” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "uy",
+   "qizil",
+   "imkoniyat",
+   "opa"
+  ],
+  "correct": 1,
+  "explain": "red — qizil."
+ },
+ {
+  "id": 1016,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“green” so‘zining ma’nosi nima?",
+   "en": "What does “green” mean?",
+   "ru": "Что означает слово “green”?",
+   "kk": "“green” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "ertalab",
+   "non",
+   "yashil",
+   "bayram"
+  ],
+  "correct": 2,
+  "explain": "green — yashil."
+ },
+ {
+  "id": 1017,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“night” so‘zining ma’nosi nima?",
+   "en": "What does “night” mean?",
+   "ru": "Что означает слово “night”?",
+   "kk": "“night” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "tun",
+   "muhim",
+   "tajriba",
+   "qarz olmoq"
+  ],
+  "correct": 0,
+  "explain": "night — tun."
+ },
+ {
+  "id": 1018,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“tomorrow” so‘zining ma’nosi nima?",
+   "en": "What does “tomorrow” mean?",
+   "ru": "Что означает слово “tomorrow”?",
+   "kk": "“tomorrow” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "ona",
+   "sarguzasht",
+   "imkoniyat",
+   "ertaga"
+  ],
+  "correct": 3,
+  "explain": "tomorrow — ertaga."
+ },
+ {
+  "id": 1019,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“drink” so‘zining ma’nosi nima?",
+   "en": "What does “drink” mean?",
+   "ru": "Что означает слово “drink”?",
+   "kk": "“drink” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "ona",
+   "muhim",
+   "shifokor",
+   "ichmoq"
+  ],
+  "correct": 3,
+  "explain": "drink — ichmoq."
+ },
+ {
+  "id": 1020,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "“run” so‘zining ma’nosi nima?",
+   "en": "What does “run” mean?",
+   "ru": "Что означает слово “run”?",
+   "kk": "“run” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "o'ylab ko'rmoq",
+   "yugurmoq",
+   "ta'sir",
+   "ertaga"
+  ],
+  "correct": 1,
+  "explain": "run — yugurmoq."
+ },
+ {
+  "id": 1021,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“difficult” so‘zining ma’nosi nima?",
+   "en": "What does “difficult” mean?",
+   "ru": "Что означает слово “difficult”?",
+   "kk": "“difficult” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "muqarrar",
+   "atrof-muhit",
+   "qiyin",
+   "yaxshilamoq"
+  ],
+  "correct": 2,
+  "explain": "difficult — qiyin."
+ },
+ {
+  "id": 1022,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“important” so‘zining ma’nosi nima?",
+   "en": "What does “important” mean?",
+   "ru": "Что означает слово “important”?",
+   "kk": "“important” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "uy vazifasi",
+   "muhim",
+   "qaror",
+   "erishmoq"
+  ],
+  "correct": 1,
+  "explain": "important — muhim."
+ },
+ {
+  "id": 1023,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“travel” so‘zining ma’nosi nima?",
+   "en": "What does “travel” mean?",
+   "ru": "Что означает слово “travel”?",
+   "kk": "“travel” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "sayohat qilmoq",
+   "maktab",
+   "puxta",
+   "kitob"
+  ],
+  "correct": 0,
+  "explain": "travel — sayohat qilmoq."
+ },
+ {
+  "id": 1024,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“ticket” so‘zining ma’nosi nima?",
+   "en": "What does “ticket” mean?",
+   "ru": "Что означает слово “ticket”?",
+   "kk": "“ticket” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "qizil",
+   "o'qituvchi",
+   "chipta",
+   "qiyin"
+  ],
+  "correct": 2,
+  "explain": "ticket — chipta."
+ },
+ {
+  "id": 1025,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“holiday” so‘zining ma’nosi nima?",
+   "en": "What does “holiday” mean?",
+   "ru": "Что означает слово “holiday”?",
+   "kk": "“holiday” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "qaror",
+   "ko'p qirrali",
+   "foyda",
+   "bayram"
+  ],
+  "correct": 3,
+  "explain": "holiday — bayram."
+ },
+ {
+  "id": 1026,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“market” so‘zining ma’nosi nima?",
+   "en": "What does “market” mean?",
+   "ru": "Что означает слово “market”?",
+   "kk": "“market” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "bozor",
+   "shahar",
+   "ko'cha",
+   "qarz olmoq"
+  ],
+  "correct": 0,
+  "explain": "market — bozor."
+ },
+ {
+  "id": 1027,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“hospital” so‘zining ma’nosi nima?",
+   "en": "What does “hospital” mean?",
+   "ru": "Что означает слово “hospital”?",
+   "kk": "“hospital” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "kasalxona",
+   "sabrli",
+   "saqlab qolmoq",
+   "olma"
+  ],
+  "correct": 0,
+  "explain": "hospital — kasalxona."
+ },
+ {
+  "id": 1028,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“homework” so‘zining ma’nosi nima?",
+   "en": "What does “homework” mean?",
+   "ru": "Что означает слово “homework”?",
+   "kk": "“homework” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "ertalab",
+   "uy vazifasi",
+   "puchaytirmoq",
+   "esda saqlamoq"
+  ],
+  "correct": 1,
+  "explain": "homework — uy vazifasi."
+ },
+ {
+  "id": 1029,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“answer” so‘zining ma’nosi nima?",
+   "en": "What does “answer” mean?",
+   "ru": "Что означает слово “answer”?",
+   "kk": "“answer” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "yemoq",
+   "xayr",
+   "yechim",
+   "javob"
+  ],
+  "correct": 3,
+  "explain": "answer — javob."
+ },
+ {
+  "id": 1030,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“forget” so‘zining ma’nosi nima?",
+   "en": "What does “forget” mean?",
+   "ru": "Что означает слово “forget”?",
+   "kk": "“forget” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "jadval",
+   "puchaytirmoq",
+   "qiziquvchan",
+   "unutmoq"
+  ],
+  "correct": 3,
+  "explain": "forget — unutmoq."
+ },
+ {
+  "id": 1031,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“borrow” so‘zining ma’nosi nima?",
+   "en": "What does “borrow” mean?",
+   "ru": "Что означает слово “borrow”?",
+   "kk": "“borrow” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "uxlamoq",
+   "sezilarli",
+   "qarz olmoq",
+   "boshqarmoq"
+  ],
+  "correct": 2,
+  "explain": "borrow — qarz olmoq."
+ },
+ {
+  "id": 1032,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“adventure” so‘zining ma’nosi nima?",
+   "en": "What does “adventure” mean?",
+   "ru": "Что означает слово “adventure”?",
+   "kk": "“adventure” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "kasalxona",
+   "qiyinchilik",
+   "sarguzasht",
+   "muqarrar"
+  ],
+  "correct": 2,
+  "explain": "adventure — sarguzasht."
+ },
+ {
+  "id": 1033,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“opportunity” so‘zining ma’nosi nima?",
+   "en": "What does “opportunity” mean?",
+   "ru": "Что означает слово “opportunity”?",
+   "kk": "“opportunity” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "imkoniyat",
+   "opa",
+   "chiroyli",
+   "sut"
+  ],
+  "correct": 0,
+  "explain": "opportunity — imkoniyat."
+ },
+ {
+  "id": 1034,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“improve” so‘zining ma’nosi nima?",
+   "en": "What does “improve” mean?",
+   "ru": "Что означает слово “improve”?",
+   "kk": "“improve” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "yaxshilamoq",
+   "qiyinchilik",
+   "muqarrar",
+   "zarur"
+  ],
+  "correct": 0,
+  "explain": "improve — yaxshilamoq."
+ },
+ {
+  "id": 1035,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“decision” so‘zining ma’nosi nima?",
+   "en": "What does “decision” mean?",
+   "ru": "Что означает слово “decision”?",
+   "kk": "“decision” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "puxta",
+   "rahmat",
+   "yashil",
+   "qaror"
+  ],
+  "correct": 3,
+  "explain": "decision — qaror."
+ },
+ {
+  "id": 1036,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“challenge” so‘zining ma’nosi nima?",
+   "en": "What does “challenge” mean?",
+   "ru": "Что означает слово “challenge”?",
+   "kk": "“challenge” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "ishonchli",
+   "sut",
+   "qiyinchilik",
+   "kichik"
+  ],
+  "correct": 2,
+  "explain": "challenge — qiyinchilik."
+ },
+ {
+  "id": 1037,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“curious” so‘zining ma’nosi nima?",
+   "en": "What does “curious” mean?",
+   "ru": "Что означает слово “curious”?",
+   "kk": "“curious” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "muqarrar",
+   "qiziquvchan",
+   "aka",
+   "foyda"
+  ],
+  "correct": 1,
+  "explain": "curious — qiziquvchan."
+ },
+ {
+  "id": 1038,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“honest” so‘zining ma’nosi nima?",
+   "en": "What does “honest” mean?",
+   "ru": "Что означает слово “honest”?",
+   "kk": "“honest” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "halol",
+   "ota",
+   "boshqarmoq",
+   "maktab"
+  ],
+  "correct": 0,
+  "explain": "honest — halol."
+ },
+ {
+  "id": 1039,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“reliable” so‘zining ma’nosi nima?",
+   "en": "What does “reliable” mean?",
+   "ru": "Что означает слово “reliable”?",
+   "kk": "“reliable” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "salom",
+   "ta'sir",
+   "ishonchli (tayanchli)",
+   "chipta"
+  ],
+  "correct": 2,
+  "explain": "reliable — ishonchli (tayanchli)."
+ },
+ {
+  "id": 1040,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“deadline” so‘zining ma’nosi nima?",
+   "en": "What does “deadline” mean?",
+   "ru": "Что означает слово “deadline”?",
+   "kk": "“deadline” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "oxirgi muddat",
+   "sarguzasht",
+   "bilim",
+   "savol"
+  ],
+  "correct": 0,
+  "explain": "deadline — oxirgi muddat."
+ },
+ {
+  "id": 1041,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "“prefer” so‘zining ma’nosi nima?",
+   "en": "What does “prefer” mean?",
+   "ru": "Что означает слово “prefer”?",
+   "kk": "“prefer” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "afzal ko'rmoq",
+   "imkoniyat",
+   "suv",
+   "halol"
+  ],
+  "correct": 0,
+  "explain": "prefer — afzal ko'rmoq."
+ },
+ {
+  "id": 1042,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“available” so‘zining ma’nosi nima?",
+   "en": "What does “available” mean?",
+   "ru": "Что означает слово “available”?",
+   "kk": "“available” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "mushuk",
+   "mavjud",
+   "rahmat",
+   "ta'sir"
+  ],
+  "correct": 1,
+  "explain": "available — mavjud."
+ },
+ {
+  "id": 1043,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“consider” so‘zining ma’nosi nima?",
+   "en": "What does “consider” mean?",
+   "ru": "Что означает слово “consider”?",
+   "kk": "“consider” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "talaba",
+   "o'ylab ko'rmoq",
+   "opa",
+   "barqaror"
+  ],
+  "correct": 1,
+  "explain": "consider — o'ylab ko'rmoq."
+ },
+ {
+  "id": 1044,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“essential” so‘zining ma’nosi nima?",
+   "en": "What does “essential” mean?",
+   "ru": "Что означает слово “essential”?",
+   "kk": "“essential” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "muhim",
+   "zarur",
+   "iltimos",
+   "puchaytirmoq"
+  ],
+  "correct": 1,
+  "explain": "essential — zarur."
+ },
+ {
+  "id": 1045,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“maintain” so‘zining ma’nosi nima?",
+   "en": "What does “maintain” mean?",
+   "ru": "Что означает слово “maintain”?",
+   "kk": "“maintain” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "salom",
+   "yutuq",
+   "ishonchli (tayanchli)",
+   "saqlab qolmoq"
+  ],
+  "correct": 3,
+  "explain": "maintain — saqlab qolmoq."
+ },
+ {
+  "id": 1046,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“reputation” so‘zining ma’nosi nima?",
+   "en": "What does “reputation” mean?",
+   "ru": "Что означает слово “reputation”?",
+   "kk": "“reputation” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "obro'",
+   "do'st",
+   "ko'k",
+   "ta'sir"
+  ],
+  "correct": 0,
+  "explain": "reputation — obro'."
+ },
+ {
+  "id": 1047,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“sustainable” so‘zining ma’nosi nima?",
+   "en": "What does “sustainable” mean?",
+   "ru": "Что означает слово “sustainable”?",
+   "kk": "“sustainable” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "mashina",
+   "ichmoq",
+   "sezilarli",
+   "barqaror"
+  ],
+  "correct": 3,
+  "explain": "sustainable — barqaror."
+ },
+ {
+  "id": 1048,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“comprehensive” so‘zining ma’nosi nima?",
+   "en": "What does “comprehensive” mean?",
+   "ru": "Что означает слово “comprehensive”?",
+   "kk": "“comprehensive” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "uy vazifasi",
+   "katta",
+   "keng qamrovli",
+   "talaba"
+  ],
+  "correct": 2,
+  "explain": "comprehensive — keng qamrovli."
+ },
+ {
+  "id": 1049,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“meticulous” so‘zining ma’nosi nima?",
+   "en": "What does “meticulous” mean?",
+   "ru": "Что означает слово “meticulous”?",
+   "kk": "“meticulous” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "talaba",
+   "kasalxona",
+   "puxta",
+   "saqlab qolmoq"
+  ],
+  "correct": 2,
+  "explain": "meticulous — puxta."
+ },
+ {
+  "id": 1050,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“substantial” so‘zining ma’nosi nima?",
+   "en": "What does “substantial” mean?",
+   "ru": "Что означает слово “substantial”?",
+   "kk": "“substantial” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "sezilarli",
+   "chipta",
+   "it",
+   "chidamli"
+  ],
+  "correct": 0,
+  "explain": "substantial — sezilarli."
+ },
+ {
+  "id": 1051,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "“versatile” so‘zining ma’nosi nima?",
+   "en": "What does “versatile” mean?",
+   "ru": "Что означает слово “versatile”?",
+   "kk": "“versatile” сөзінің мағынасы қандай?"
+  },
+  "a": [
+   "uy vazifasi",
+   "kichik",
+   "bozor",
+   "ko'p qirrali"
+  ],
+  "correct": 3,
+  "explain": "versatile — ko'p qirrali."
+ },
+ {
+  "id": 1052,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "Gapni to‘ldiring: She ___ to school every day.",
+   "en": "Complete the sentence: She ___ to school every day.",
+   "ru": "Дополните предложение: She ___ to school every day.",
+   "kk": "Сөйлемді толтырыңыз: She ___ to school every day."
+  },
+  "a": [
+   "gone",
+   "going",
+   "goes",
+   "go"
+  ],
+  "correct": 2,
+  "explain": "He/She/It + verb-s (Present Simple)."
+ },
+ {
+  "id": 1053,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "Gapni to‘ldiring: I ___ a book now.",
+   "en": "Complete the sentence: I ___ a book now.",
+   "ru": "Дополните предложение: I ___ a book now.",
+   "kk": "Сөйлемді толтырыңыз: I ___ a book now."
+  },
+  "a": [
+   "reads",
+   "am reading",
+   "read",
+   "reading"
+  ],
+  "correct": 1,
+  "explain": "Present Continuous: am/is/are + V-ing."
+ },
+ {
+  "id": 1054,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "Gapni to‘ldiring: They ___ football yesterday.",
+   "en": "Complete the sentence: They ___ football yesterday.",
+   "ru": "Дополните предложение: They ___ football yesterday.",
+   "kk": "Сөйлемді толтырыңыз: They ___ football yesterday."
+  },
+  "a": [
+   "played",
+   "play",
+   "plays",
+   "playing"
+  ],
+  "correct": 0,
+  "explain": "Past Simple: V-ed."
+ },
+ {
+  "id": 1055,
+  "subject": "english",
+  "level": "easy",
+  "q": {
+   "uz": "Gapni to‘ldiring: There ___ two cats in the room.",
+   "en": "Complete the sentence: There ___ two cats in the room.",
+   "ru": "Дополните предложение: There ___ two cats in the room.",
+   "kk": "Сөйлемді толтырыңыз: There ___ two cats in the room."
+  },
+  "a": [
+   "am",
+   "is",
+   "be",
+   "are"
+  ],
+  "correct": 3,
+  "explain": "Plural noun → there are."
+ },
+ {
+  "id": 1056,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "Gapni to‘ldiring: This is ___ apple.",
+   "en": "Complete the sentence: This is ___ apple.",
+   "ru": "Дополните предложение: This is ___ apple.",
+   "kk": "Сөйлемді толтырыңыз: This is ___ apple."
+  },
+  "a": [
+   "a",
+   "an",
+   "any",
+   "the a"
+  ],
+  "correct": 1,
+  "explain": "Vowel sound → an."
+ },
+ {
+  "id": 1057,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "Gapni to‘ldiring: He is ___ than his brother.",
+   "en": "Complete the sentence: He is ___ than his brother.",
+   "ru": "Дополните предложение: He is ___ than his brother.",
+   "kk": "Сөйлемді толтырыңыз: He is ___ than his brother."
+  },
+  "a": [
+   "tall",
+   "tallest",
+   "taller",
+   "more tall"
+  ],
+  "correct": 2,
+  "explain": "Comparative: tall → taller."
+ },
+ {
+  "id": 1058,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "Gapni to‘ldiring: I have ___ finished my homework.",
+   "en": "Complete the sentence: I have ___ finished my homework.",
+   "ru": "Дополните предложение: I have ___ finished my homework.",
+   "kk": "Сөйлемді толтырыңыз: I have ___ finished my homework."
+  },
+  "a": [
+   "ago",
+   "yesterday",
+   "already",
+   "tomorrow"
+  ],
+  "correct": 2,
+  "explain": "Present Perfect + already."
+ },
+ {
+  "id": 1059,
+  "subject": "english",
+  "level": "medium",
+  "q": {
+   "uz": "Gapni to‘ldiring: If it rains, we ___ at home.",
+   "en": "Complete the sentence: If it rains, we ___ at home.",
+   "ru": "Дополните предложение: If it rains, we ___ at home.",
+   "kk": "Сөйлемді толтырыңыз: If it rains, we ___ at home."
+  },
+  "a": [
+   "staying",
+   "would stayed",
+   "will stay",
+   "stayed"
+  ],
+  "correct": 2,
+  "explain": "First conditional: if + present, will + verb."
+ },
+ {
+  "id": 1060,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "Gapni to‘ldiring: She asked me where I ___.",
+   "en": "Complete the sentence: She asked me where I ___.",
+   "ru": "Дополните предложение: She asked me where I ___.",
+   "kk": "Сөйлемді толтырыңыз: She asked me where I ___."
+  },
+  "a": [
+   "am living",
+   "lives",
+   "lived",
+   "live"
+  ],
+  "correct": 2,
+  "explain": "Reported speech: backshift."
+ },
+ {
+  "id": 1061,
+  "subject": "english",
+  "level": "hard",
+  "q": {
+   "uz": "Gapni to‘ldiring: The book ___ by millions of people.",
+   "en": "Complete the sentence: The book ___ by millions of people.",
+   "ru": "Дополните предложение: The book ___ by millions of people.",
+   "kk": "Сөйлемді толтырыңыз: The book ___ by millions of people."
+  },
+  "a": [
+   "was read",
+   "read",
+   "is reading",
+   "has reading"
+  ],
+  "correct": 0,
+  "explain": "Passive voice: was + V3."
+ },
+ {
+  "id": 1062,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "9 × 12 nechaga teng?",
+   "en": "What is 9 × 12?",
+   "ru": "Сколько будет 9 × 12?",
+   "kk": "9 × 12 қанша болады?"
+  },
+  "a": [
+   "102",
+   "118",
+   "115",
+   "108"
+  ],
+  "correct": 3,
+  "explain": "9 × 12 = 108."
+ },
+ {
+  "id": 1063,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "8 × 3 nechaga teng?",
+   "en": "What is 8 × 3?",
+   "ru": "Сколько будет 8 × 3?",
+   "kk": "8 × 3 қанша болады?"
+  },
+  "a": [
+   "24",
+   "31",
+   "34",
+   "21"
+  ],
+  "correct": 0,
+  "explain": "8 × 3 = 24."
+ },
+ {
+  "id": 1064,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "18 × 11 nechaga teng?",
+   "en": "What is 18 × 11?",
+   "ru": "Сколько будет 18 × 11?",
+   "kk": "18 × 11 қанша болады?"
+  },
+  "a": [
+   "192",
+   "198",
+   "208",
+   "205"
+  ],
+  "correct": 1,
+  "explain": "18 × 11 = 198."
+ },
+ {
+  "id": 1065,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "7 × 11 nechaga teng?",
+   "en": "What is 7 × 11?",
+   "ru": "Сколько будет 7 × 11?",
+   "kk": "7 × 11 қанша болады?"
+  },
+  "a": [
+   "68",
+   "77",
+   "87",
+   "84"
+  ],
+  "correct": 1,
+  "explain": "7 × 11 = 77."
+ },
+ {
+  "id": 1066,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "17 × 5 nechaga teng?",
+   "en": "What is 17 × 5?",
+   "ru": "Сколько будет 17 × 5?",
+   "kk": "17 × 5 қанша болады?"
+  },
+  "a": [
+   "95",
+   "81",
+   "87",
+   "85"
+  ],
+  "correct": 3,
+  "explain": "17 × 5 = 85."
+ },
+ {
+  "id": 1067,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "10 × 7 nechaga teng?",
+   "en": "What is 10 × 7?",
+   "ru": "Сколько будет 10 × 7?",
+   "kk": "10 × 7 қанша болады?"
+  },
+  "a": [
+   "67",
+   "70",
+   "71",
+   "80"
+  ],
+  "correct": 1,
+  "explain": "10 × 7 = 70."
+ },
+ {
+  "id": 1068,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "17 × 4 nechaga teng?",
+   "en": "What is 17 × 4?",
+   "ru": "Сколько будет 17 × 4?",
+   "kk": "17 × 4 қанша болады?"
+  },
+  "a": [
+   "68",
+   "78",
+   "66",
+   "75"
+  ],
+  "correct": 0,
+  "explain": "17 × 4 = 68."
+ },
+ {
+  "id": 1069,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "19 × 12 nechaga teng?",
+   "en": "What is 19 × 12?",
+   "ru": "Сколько будет 19 × 12?",
+   "kk": "19 × 12 қанша болады?"
+  },
+  "a": [
+   "238",
+   "219",
+   "231",
+   "228"
+  ],
+  "correct": 3,
+  "explain": "19 × 12 = 228."
+ },
+ {
+  "id": 1070,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "17 × 8 nechaga teng?",
+   "en": "What is 17 × 8?",
+   "ru": "Сколько будет 17 × 8?",
+   "kk": "17 × 8 қанша болады?"
+  },
+  "a": [
+   "136",
+   "143",
+   "146",
+   "133"
+  ],
+  "correct": 0,
+  "explain": "17 × 8 = 136."
+ },
+ {
+  "id": 1071,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "15 × 4 nechaga teng?",
+   "en": "What is 15 × 4?",
+   "ru": "Сколько будет 15 × 4?",
+   "kk": "15 × 4 қанша болады?"
+  },
+  "a": [
+   "60",
+   "56",
+   "67",
+   "70"
+  ],
+  "correct": 0,
+  "explain": "15 × 4 = 60."
+ },
+ {
+  "id": 1072,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "18 × 9 nechaga teng?",
+   "en": "What is 18 × 9?",
+   "ru": "Сколько будет 18 × 9?",
+   "kk": "18 × 9 қанша болады?"
+  },
+  "a": [
+   "162",
+   "156",
+   "170",
+   "172"
+  ],
+  "correct": 0,
+  "explain": "18 × 9 = 162."
+ },
+ {
+  "id": 1073,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "19 × 5 nechaga teng?",
+   "en": "What is 19 × 5?",
+   "ru": "Сколько будет 19 × 5?",
+   "kk": "19 × 5 қанша болады?"
+  },
+  "a": [
+   "95",
+   "105",
+   "102",
+   "92"
+  ],
+  "correct": 0,
+  "explain": "19 × 5 = 95."
+ },
+ {
+  "id": 1074,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "203 + 167 = ?",
+   "en": "203 + 167 = ?",
+   "ru": "203 + 167 = ?",
+   "kk": "203 + 167 = ?"
+  },
+  "a": [
+   "366",
+   "470",
+   "374",
+   "370"
+  ],
+  "correct": 3,
+  "explain": "203 + 167 = 370."
+ },
+ {
+  "id": 1075,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "288 + 47 = ?",
+   "en": "288 + 47 = ?",
+   "ru": "288 + 47 = ?",
+   "kk": "288 + 47 = ?"
+  },
+  "a": [
+   "343",
+   "323",
+   "435",
+   "335"
+  ],
+  "correct": 3,
+  "explain": "288 + 47 = 335."
+ },
+ {
+  "id": 1076,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "277 + 168 = ?",
+   "en": "277 + 168 = ?",
+   "ru": "277 + 168 = ?",
+   "kk": "277 + 168 = ?"
+  },
+  "a": [
+   "545",
+   "439",
+   "456",
+   "445"
+  ],
+  "correct": 3,
+  "explain": "277 + 168 = 445."
+ },
+ {
+  "id": 1077,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "136 + 148 = ?",
+   "en": "136 + 148 = ?",
+   "ru": "136 + 148 = ?",
+   "kk": "136 + 148 = ?"
+  },
+  "a": [
+   "285",
+   "384",
+   "275",
+   "284"
+  ],
+  "correct": 3,
+  "explain": "136 + 148 = 284."
+ },
+ {
+  "id": 1078,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "409 + 181 = ?",
+   "en": "409 + 181 = ?",
+   "ru": "409 + 181 = ?",
+   "kk": "409 + 181 = ?"
+  },
+  "a": [
+   "581",
+   "593",
+   "590",
+   "690"
+  ],
+  "correct": 2,
+  "explain": "409 + 181 = 590."
+ },
+ {
+  "id": 1079,
+  "subject": "math",
+  "level": "easy",
+  "q": {
+   "uz": "129 + 70 = ?",
+   "en": "129 + 70 = ?",
+   "ru": "129 + 70 = ?",
+   "kk": "129 + 70 = ?"
+  },
+  "a": [
+   "299",
+   "197",
+   "199",
+   "210"
+  ],
+  "correct": 2,
+  "explain": "129 + 70 = 199."
+ },
+ {
+  "id": 1080,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "78 ÷ 6 nechaga teng?",
+   "en": "What is 78 ÷ 6?",
+   "ru": "Сколько будет 78 ÷ 6?",
+   "kk": "78 ÷ 6 қанша болады?"
+  },
+  "a": [
+   "16",
+   "14",
+   "13",
+   "12"
+  ],
+  "correct": 2,
+  "explain": "78 ÷ 6 = 13."
+ },
+ {
+  "id": 1081,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "108 ÷ 9 nechaga teng?",
+   "en": "What is 108 ÷ 9?",
+   "ru": "Сколько будет 108 ÷ 9?",
+   "kk": "108 ÷ 9 қанша болады?"
+  },
+  "a": [
+   "15",
+   "12",
+   "13",
+   "11"
+  ],
+  "correct": 1,
+  "explain": "108 ÷ 9 = 12."
+ },
+ {
+  "id": 1082,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "36 ÷ 4 nechaga teng?",
+   "en": "What is 36 ÷ 4?",
+   "ru": "Сколько будет 36 ÷ 4?",
+   "kk": "36 ÷ 4 қанша болады?"
+  },
+  "a": [
+   "8",
+   "10",
+   "12",
+   "9"
+  ],
+  "correct": 3,
+  "explain": "36 ÷ 4 = 9."
+ },
+ {
+  "id": 1083,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "28 ÷ 4 nechaga teng?",
+   "en": "What is 28 ÷ 4?",
+   "ru": "Сколько будет 28 ÷ 4?",
+   "kk": "28 ÷ 4 қанша болады?"
+  },
+  "a": [
+   "6",
+   "7",
+   "10",
+   "8"
+  ],
+  "correct": 1,
+  "explain": "28 ÷ 4 = 7."
+ },
+ {
+  "id": 1084,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "24 ÷ 3 nechaga teng?",
+   "en": "What is 24 ÷ 3?",
+   "ru": "Сколько будет 24 ÷ 3?",
+   "kk": "24 ÷ 3 қанша болады?"
+  },
+  "a": [
+   "8",
+   "7",
+   "11",
+   "9"
+  ],
+  "correct": 0,
+  "explain": "24 ÷ 3 = 8."
+ },
+ {
+  "id": 1085,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "135 ÷ 9 nechaga teng?",
+   "en": "What is 135 ÷ 9?",
+   "ru": "Сколько будет 135 ÷ 9?",
+   "kk": "135 ÷ 9 қанша болады?"
+  },
+  "a": [
+   "15",
+   "14",
+   "16",
+   "18"
+  ],
+  "correct": 0,
+  "explain": "135 ÷ 9 = 15."
+ },
+ {
+  "id": 1086,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "40 ning 10% i nechaga teng?",
+   "en": "What is 10% of 40?",
+   "ru": "Сколько составляет 10% от 40?",
+   "kk": "40 санының 10% қанша?"
+  },
+  "a": [
+   "4",
+   "8",
+   "0",
+   "9"
+  ],
+  "correct": 0,
+  "explain": "40 × 10/100 = 4."
+ },
+ {
+  "id": 1087,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "80 ning 20% i nechaga teng?",
+   "en": "What is 20% of 80?",
+   "ru": "Сколько составляет 20% от 80?",
+   "kk": "80 санының 20% қанша?"
+  },
+  "a": [
+   "12",
+   "21",
+   "16",
+   "32"
+  ],
+  "correct": 2,
+  "explain": "80 × 20/100 = 16."
+ },
+ {
+  "id": 1088,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "120 ning 25% i nechaga teng?",
+   "en": "What is 25% of 120?",
+   "ru": "Сколько составляет 25% от 120?",
+   "kk": "120 санының 25% қанша?"
+  },
+  "a": [
+   "60",
+   "35",
+   "26",
+   "30"
+  ],
+  "correct": 3,
+  "explain": "120 × 25/100 = 30."
+ },
+ {
+  "id": 1089,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "200 ning 50% i nechaga teng?",
+   "en": "What is 50% of 200?",
+   "ru": "Сколько составляет 50% от 200?",
+   "kk": "200 санының 50% қанша?"
+  },
+  "a": [
+   "200",
+   "100",
+   "96",
+   "105"
+  ],
+  "correct": 1,
+  "explain": "200 × 50/100 = 100."
+ },
+ {
+  "id": 1090,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "60 ning 10% i nechaga teng?",
+   "en": "What is 10% of 60?",
+   "ru": "Сколько составляет 10% от 60?",
+   "kk": "60 санының 10% қанша?"
+  },
+  "a": [
+   "11",
+   "2",
+   "12",
+   "6"
+  ],
+  "correct": 3,
+  "explain": "60 × 10/100 = 6."
+ },
+ {
+  "id": 1091,
+  "subject": "math",
+  "level": "hard",
+  "q": {
+   "uz": "7x + 2 = 72. x nechaga teng?",
+   "en": "7x + 2 = 72. Find x.",
+   "ru": "7x + 2 = 72. Найдите x.",
+   "kk": "7x + 2 = 72. x-ті табыңыз."
+  },
+  "a": [
+   "9",
+   "13",
+   "11",
+   "10"
+  ],
+  "correct": 3,
+  "explain": "7x = 70, x = 10."
+ },
+ {
+  "id": 1092,
+  "subject": "math",
+  "level": "hard",
+  "q": {
+   "uz": "8x + 7 = 79. x nechaga teng?",
+   "en": "8x + 7 = 79. Find x.",
+   "ru": "8x + 7 = 79. Найдите x.",
+   "kk": "8x + 7 = 79. x-ті табыңыз."
+  },
+  "a": [
+   "10",
+   "12",
+   "8",
+   "9"
+  ],
+  "correct": 3,
+  "explain": "8x = 72, x = 9."
+ },
+ {
+  "id": 1093,
+  "subject": "math",
+  "level": "hard",
+  "q": {
+   "uz": "2x + 5 = 15. x nechaga teng?",
+   "en": "2x + 5 = 15. Find x.",
+   "ru": "2x + 5 = 15. Найдите x.",
+   "kk": "2x + 5 = 15. x-ті табыңыз."
+  },
+  "a": [
+   "4",
+   "6",
+   "5",
+   "8"
+  ],
+  "correct": 2,
+  "explain": "2x = 10, x = 5."
+ },
+ {
+  "id": 1094,
+  "subject": "math",
+  "level": "hard",
+  "q": {
+   "uz": "3x + 6 = 27. x nechaga teng?",
+   "en": "3x + 6 = 27. Find x.",
+   "ru": "3x + 6 = 27. Найдите x.",
+   "kk": "3x + 6 = 27. x-ті табыңыз."
+  },
+  "a": [
+   "8",
+   "10",
+   "7",
+   "6"
+  ],
+  "correct": 2,
+  "explain": "3x = 21, x = 7."
+ },
+ {
+  "id": 1095,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "To‘g‘ri to‘rtburchak tomonlari 5 va 5. Yuzi nechaga teng?",
+   "en": "A rectangle has sides 5 and 5. What is its area?",
+   "ru": "Стороны прямоугольника 5 и 5. Чему равна площадь?",
+   "kk": "Тіктөртбұрыштың қабырғалары 5 және 5. Ауданы қанша?"
+  },
+  "a": [
+   "20",
+   "25",
+   "30",
+   "20"
+  ],
+  "correct": 1,
+  "explain": "S = 5 × 5 = 25."
+ },
+ {
+  "id": 1096,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "To‘g‘ri to‘rtburchak tomonlari 6 va 4. Yuzi nechaga teng?",
+   "en": "A rectangle has sides 6 and 4. What is its area?",
+   "ru": "Стороны прямоугольника 6 и 4. Чему равна площадь?",
+   "kk": "Тіктөртбұрыштың қабырғалары 6 және 4. Ауданы қанша?"
+  },
+  "a": [
+   "20",
+   "30",
+   "20",
+   "24"
+  ],
+  "correct": 3,
+  "explain": "S = 6 × 4 = 24."
+ },
+ {
+  "id": 1097,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "To‘g‘ri to‘rtburchak tomonlari 7 va 3. Yuzi nechaga teng?",
+   "en": "A rectangle has sides 7 and 3. What is its area?",
+   "ru": "Стороны прямоугольника 7 и 3. Чему равна площадь?",
+   "kk": "Тіктөртбұрыштың қабырғалары 7 және 3. Ауданы қанша?"
+  },
+  "a": [
+   "21",
+   "28",
+   "20",
+   "18"
+  ],
+  "correct": 0,
+  "explain": "S = 7 × 3 = 21."
+ },
+ {
+  "id": 1098,
+  "subject": "math",
+  "level": "medium",
+  "q": {
+   "uz": "To‘g‘ri to‘rtburchak tomonlari 8 va 5. Yuzi nechaga teng?",
+   "en": "A rectangle has sides 8 and 5. What is its area?",
+   "ru": "Стороны прямоугольника 8 и 5. Чему равна площадь?",
+   "kk": "Тіктөртбұрыштың қабырғалары 8 және 5. Ауданы қанша?"
+  },
+  "a": [
+   "35",
+   "40",
+   "26",
+   "48"
+  ],
+  "correct": 1,
+  "explain": "S = 8 × 5 = 40."
+ },
+ {
+  "id": 1099,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 8, 12, 16, 20, ?",
+   "en": "Find the next number: 8, 12, 16, 20, ?",
+   "ru": "Найдите следующее число: 8, 12, 16, 20, ?",
+   "kk": "Келесі санды табыңыз: 8, 12, 16, 20, ?"
+  },
+  "a": [
+   "28",
+   "25",
+   "23",
+   "24"
+  ],
+  "correct": 3,
+  "explain": "Har safar +4."
+ },
+ {
+  "id": 1100,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 6, 11, 16, 21, ?",
+   "en": "Find the next number: 6, 11, 16, 21, ?",
+   "ru": "Найдите следующее число: 6, 11, 16, 21, ?",
+   "kk": "Келесі санды табыңыз: 6, 11, 16, 21, ?"
+  },
+  "a": [
+   "31",
+   "25",
+   "27",
+   "26"
+  ],
+  "correct": 3,
+  "explain": "Har safar +5."
+ },
+ {
+  "id": 1101,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 4, 9, 14, 19, ?",
+   "en": "Find the next number: 4, 9, 14, 19, ?",
+   "ru": "Найдите следующее число: 4, 9, 14, 19, ?",
+   "kk": "Келесі санды табыңыз: 4, 9, 14, 19, ?"
+  },
+  "a": [
+   "29",
+   "23",
+   "24",
+   "25"
+  ],
+  "correct": 2,
+  "explain": "Har safar +5."
+ },
+ {
+  "id": 1102,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 4, 8, 12, 16, ?",
+   "en": "Find the next number: 4, 8, 12, 16, ?",
+   "ru": "Найдите следующее число: 4, 8, 12, 16, ?",
+   "kk": "Келесі санды табыңыз: 4, 8, 12, 16, ?"
+  },
+  "a": [
+   "20",
+   "19",
+   "24",
+   "21"
+  ],
+  "correct": 0,
+  "explain": "Har safar +4."
+ },
+ {
+  "id": 1103,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 4, 8, 12, 16, ?",
+   "en": "Find the next number: 4, 8, 12, 16, ?",
+   "ru": "Найдите следующее число: 4, 8, 12, 16, ?",
+   "kk": "Келесі санды табыңыз: 4, 8, 12, 16, ?"
+  },
+  "a": [
+   "21",
+   "19",
+   "20",
+   "24"
+  ],
+  "correct": 2,
+  "explain": "Har safar +4."
+ },
+ {
+  "id": 1104,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 3, 7, 11, 15, ?",
+   "en": "Find the next number: 3, 7, 11, 15, ?",
+   "ru": "Найдите следующее число: 3, 7, 11, 15, ?",
+   "kk": "Келесі санды табыңыз: 3, 7, 11, 15, ?"
+  },
+  "a": [
+   "19",
+   "18",
+   "20",
+   "23"
+  ],
+  "correct": 0,
+  "explain": "Har safar +4."
+ },
+ {
+  "id": 1105,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 5, 12, 19, 26, ?",
+   "en": "Find the next number: 5, 12, 19, 26, ?",
+   "ru": "Найдите следующее число: 5, 12, 19, 26, ?",
+   "kk": "Келесі санды табыңыз: 5, 12, 19, 26, ?"
+  },
+  "a": [
+   "32",
+   "33",
+   "34",
+   "40"
+  ],
+  "correct": 1,
+  "explain": "Har safar +7."
+ },
+ {
+  "id": 1106,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 4, 6, 8, 10, ?",
+   "en": "Find the next number: 4, 6, 8, 10, ?",
+   "ru": "Найдите следующее число: 4, 6, 8, 10, ?",
+   "kk": "Келесі санды табыңыз: 4, 6, 8, 10, ?"
+  },
+  "a": [
+   "13",
+   "12",
+   "11",
+   "14"
+  ],
+  "correct": 1,
+  "explain": "Har safar +2."
+ },
+ {
+  "id": 1107,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 5, 10, 15, 20, ?",
+   "en": "Find the next number: 5, 10, 15, 20, ?",
+   "ru": "Найдите следующее число: 5, 10, 15, 20, ?",
+   "kk": "Келесі санды табыңыз: 5, 10, 15, 20, ?"
+  },
+  "a": [
+   "30",
+   "26",
+   "25",
+   "24"
+  ],
+  "correct": 2,
+  "explain": "Har safar +5."
+ },
+ {
+  "id": 1108,
+  "subject": "logic",
+  "level": "easy",
+  "q": {
+   "uz": "Keyingi sonni toping: 7, 13, 19, 25, ?",
+   "en": "Find the next number: 7, 13, 19, 25, ?",
+   "ru": "Найдите следующее число: 7, 13, 19, 25, ?",
+   "kk": "Келесі санды табыңыз: 7, 13, 19, 25, ?"
+  },
+  "a": [
+   "31",
+   "37",
+   "32",
+   "30"
+  ],
+  "correct": 0,
+  "explain": "Har safar +6."
+ },
+ {
+  "id": 1109,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Keyingi sonni toping: 3, 9, 27, 81, ?",
+   "en": "Find the next number: 3, 9, 27, 81, ?",
+   "ru": "Найдите следующее число: 3, 9, 27, 81, ?",
+   "kk": "Келесі санды табыңыз: 3, 9, 27, 81, ?"
+  },
+  "a": [
+   "246",
+   "240",
+   "243",
+   "486"
+  ],
+  "correct": 2,
+  "explain": "Har safar ×3."
+ },
+ {
+  "id": 1110,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Keyingi sonni toping: 1, 3, 9, 27, ?",
+   "en": "Find the next number: 1, 3, 9, 27, ?",
+   "ru": "Найдите следующее число: 1, 3, 9, 27, ?",
+   "kk": "Келесі санды табыңыз: 1, 3, 9, 27, ?"
+  },
+  "a": [
+   "162",
+   "78",
+   "84",
+   "81"
+  ],
+  "correct": 3,
+  "explain": "Har safar ×3."
+ },
+ {
+  "id": 1111,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Keyingi sonni toping: 3, 9, 27, 81, ?",
+   "en": "Find the next number: 3, 9, 27, 81, ?",
+   "ru": "Найдите следующее число: 3, 9, 27, 81, ?",
+   "kk": "Келесі санды табыңыз: 3, 9, 27, 81, ?"
+  },
+  "a": [
+   "243",
+   "246",
+   "486",
+   "240"
+  ],
+  "correct": 0,
+  "explain": "Har safar ×3."
+ },
+ {
+  "id": 1112,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Keyingi sonni toping: 4, 12, 36, 108, ?",
+   "en": "Find the next number: 4, 12, 36, 108, ?",
+   "ru": "Найдите следующее число: 4, 12, 36, 108, ?",
+   "kk": "Келесі санды табыңыз: 4, 12, 36, 108, ?"
+  },
+  "a": [
+   "327",
+   "324",
+   "648",
+   "321"
+  ],
+  "correct": 1,
+  "explain": "Har safar ×3."
+ },
+ {
+  "id": 1113,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Keyingi sonni toping: 3, 9, 27, 81, ?",
+   "en": "Find the next number: 3, 9, 27, 81, ?",
+   "ru": "Найдите следующее число: 3, 9, 27, 81, ?",
+   "kk": "Келесі санды табыңыз: 3, 9, 27, 81, ?"
+  },
+  "a": [
+   "486",
+   "243",
+   "246",
+   "240"
+  ],
+  "correct": 1,
+  "explain": "Har safar ×3."
+ },
+ {
+  "id": 1114,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Ahmad Bobirdan baland, Bobir Karimdan baland. Eng past kim?",
+   "en": "Ahmad is taller than Bobir, Bobir is taller than Karim. Who is the shortest?",
+   "ru": "Ахмад выше Бобира, Бобир выше Карима. Кто самый низкий?",
+   "kk": "Ахмад Бобирден биік, Бобир Керимнен биік. Ең аласа кім?"
+  },
+  "a": [
+   "Aniq emas",
+   "Ahmad",
+   "Karim",
+   "Bobir"
+  ],
+  "correct": 2,
+  "explain": "Ahmad > Bobir > Karim."
+ },
+ {
+  "id": 1115,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Bir haftada necha kun bor?",
+   "en": "How many days are in a week?",
+   "ru": "Сколько дней в неделе?",
+   "kk": "Бір аптада неше күн бар?"
+  },
+  "a": [
+   "7",
+   "6",
+   "8",
+   "5"
+  ],
+  "correct": 0,
+  "explain": "7 kun."
+ },
+ {
+  "id": 1116,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Qaysi biri ortiqcha: olma, nok, sabzi, behi?",
+   "en": "Odd one out: apple, pear, carrot, quince?",
+   "ru": "Что лишнее: яблоко, груша, морковь, айва?",
+   "kk": "Артығы қайсы: алма, алмұрт, сәбіз, бал қабақ?"
+  },
+  "a": [
+   "olma",
+   "behi",
+   "sabzi",
+   "nok"
+  ],
+  "correct": 2,
+  "explain": "Sabzi — sabzavot, qolganlari meva."
+ },
+ {
+  "id": 1117,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Soat 3:00 da soat va minut millari orasidagi burchak necha gradus?",
+   "en": "What is the angle between the clock hands at 3:00?",
+   "ru": "Какой угол между стрелками в 3:00?",
+   "kk": "3:00-де сағат тілдерінің арасындағы бұрыш қанша?"
+  },
+  "a": [
+   "120°",
+   "180°",
+   "90°",
+   "60°"
+  ],
+  "correct": 2,
+  "explain": "3 soat = 90°."
+ },
+ {
+  "id": 1118,
+  "subject": "logic",
+  "level": "medium",
+  "q": {
+   "uz": "Agar 5 mushuk 5 sichqonni 5 daqiqada tutsa, 100 mushuk 100 sichqonni necha daqiqada tutadi?",
+   "en": "If 5 cats catch 5 mice in 5 minutes, how long do 100 cats need to catch 100 mice?",
+   "ru": "Если 5 кошек ловят 5 мышей за 5 минут, за сколько 100 кошек поймают 100 мышей?",
+   "kk": "5 мысық 5 тышқанды 5 минутта ұстаса, 100 мысық 100 тышқанды қанша минутта ұстайды?"
+  },
+  "a": [
+   "5",
+   "100",
+   "20",
+   "50"
+  ],
+  "correct": 0,
+  "explain": "Har bir mushuk 5 daqiqada 1 ta sichqon tutadi."
+ },
+ {
+  "id": 1119,
+  "subject": "informatics",
+  "level": "easy",
+  "q": {
+   "uz": "HTML nima uchun ishlatiladi?",
+   "en": "What is HTML used for?",
+   "ru": "Для чего используется HTML?",
+   "kk": "HTML не үшін қолданылады?"
+  },
+  "a": [
+   "Rasm chizish dasturi",
+   "Operatsion tizim",
+   "Ma’lumotlar bazasi",
+   "Sahifa tuzilmasini yaratish"
+  ],
+  "correct": 3,
+  "explain": "HTML — veb-sahifa markup tili."
+ },
+ {
+  "id": 1120,
+  "subject": "informatics",
+  "level": "easy",
+  "q": {
+   "uz": "CSS nimani boshqaradi?",
+   "en": "What does CSS control?",
+   "ru": "Чем управляет CSS?",
+   "kk": "CSS нені басқарады?"
+  },
+  "a": [
+   "Server xotirasi",
+   "Sahifa ko‘rinishi (dizayn)",
+   "Internet tezligi",
+   "Parol xavfsizligi"
+  ],
+  "correct": 1,
+  "explain": "CSS — stil va dizayn."
+ },
+ {
+  "id": 1121,
+  "subject": "informatics",
+  "level": "easy",
+  "q": {
+   "uz": "JavaScript brauzerda nima qiladi?",
+   "en": "What does JavaScript do in the browser?",
+   "ru": "Что делает JavaScript в браузере?",
+   "kk": "JavaScript браузерде не істейді?"
+  },
+  "a": [
+   "Faqat rasm saqlaydi",
+   "Printer boshqaradi",
+   "Sahifani interaktiv qiladi",
+   "Kompyuterni o‘chiradi"
+  ],
+  "correct": 2,
+  "explain": "JS — interaktivlik."
+ },
+ {
+  "id": 1122,
+  "subject": "informatics",
+  "level": "easy",
+  "q": {
+   "uz": "1 bayt necha bitga teng?",
+   "en": "How many bits are in 1 byte?",
+   "ru": "Сколько бит в 1 байте?",
+   "kk": "1 байт неше битке тең?"
+  },
+  "a": [
+   "8",
+   "4",
+   "16",
+   "10"
+  ],
+  "correct": 0,
+  "explain": "1 bayt = 8 bit."
+ },
+ {
+  "id": 1123,
+  "subject": "informatics",
+  "level": "easy",
+  "q": {
+   "uz": "Qaysi biri dasturlash tili?",
+   "en": "Which one is a programming language?",
+   "ru": "Что из этого язык программирования?",
+   "kk": "Қайсысы бағдарламалау тілі?"
+  },
+  "a": [
+   "Python",
+   "Windows",
+   "Wi-Fi",
+   "Chrome"
+  ],
+  "correct": 0,
+  "explain": "Python — dasturlash tili."
+ },
+ {
+  "id": 1124,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "Algoritm nima?",
+   "en": "What is an algorithm?",
+   "ru": "Что такое алгоритм?",
+   "kk": "Алгоритм дегеніміз не?"
+  },
+  "a": [
+   "Masalani yechish qadamlari ketma-ketligi",
+   "Internet sayti",
+   "Fayl formati",
+   "Kompyuter turi"
+  ],
+  "correct": 0,
+  "explain": "Algoritm — aniq qadamlar ketma-ketligi."
+ },
+ {
+  "id": 1125,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "Ikkilik sanoq tizimida 101 nechaga teng?",
+   "en": "What is 101 in decimal?",
+   "ru": "Чему равно 101 в десятичной системе?",
+   "kk": "Екілік 101 ондық жүйеде неге тең?"
+  },
+  "a": [
+   "6",
+   "3",
+   "5",
+   "10"
+  ],
+  "correct": 2,
+  "explain": "1·4 + 0·2 + 1·1 = 5."
+ },
+ {
+  "id": 1126,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "“CPU” nimani anglatadi?",
+   "en": "What does “CPU” stand for?",
+   "ru": "Что означает “CPU”?",
+   "kk": "“CPU” нені білдіреді?"
+  },
+  "a": [
+   "Markaziy protsessor",
+   "Kompyuter printeri",
+   "Tarmoq kabeli",
+   "Ekran paneli"
+  ],
+  "correct": 0,
+  "explain": "Central Processing Unit."
+ },
+ {
+  "id": 1127,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "Qaysi fayl kengaytmasi rasmni bildiradi?",
+   "en": "Which file extension is an image?",
+   "ru": "Какое расширение у изображения?",
+   "kk": "Қай кеңейтім сурет болып табылады?"
+  },
+  "a": [
+   ".exe",
+   ".zip",
+   ".mp3",
+   ".png"
+  ],
+  "correct": 3,
+  "explain": ".png — rasm formati."
+ },
+ {
+  "id": 1128,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "Kuchli parol qanday bo‘ladi?",
+   "en": "What makes a strong password?",
+   "ru": "Какой пароль надёжный?",
+   "kk": "Берік құпиясөз қандай болады?"
+  },
+  "a": [
+   "123456",
+   "Ismingiz",
+   "Tug‘ilgan yilingiz",
+   "Uzun, harf+raqam+belgi aralash"
+  ],
+  "correct": 3,
+  "explain": "Uzun va murakkab parol xavfsizroq."
+ },
+ {
+  "id": 1129,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "Git nima uchun kerak?",
+   "en": "What is Git used for?",
+   "ru": "Для чего нужен Git?",
+   "kk": "Git не үшін қажет?"
+  },
+  "a": [
+   "Rasm chizish",
+   "Kod versiyalarini boshqarish",
+   "Video tahrirlash",
+   "Musiqa tinglash"
+  ],
+  "correct": 1,
+  "explain": "Git — versiyalarni boshqarish tizimi."
+ },
+ {
+  "id": 1130,
+  "subject": "informatics",
+  "level": "medium",
+  "q": {
+   "uz": "Qaysi teg eng katta sarlavhani yaratadi?",
+   "en": "Which tag creates the largest heading?",
+   "ru": "Какой тег создаёт самый крупный заголовок?",
+   "kk": "Қай тег ең үлкен тақырып жасайды?"
+  },
+  "a": [
+   "<p>",
+   "<h6>",
+   "<div>",
+   "<h1>"
+  ],
+  "correct": 3,
+  "explain": "<h1> — asosiy sarlavha."
+ }
+]

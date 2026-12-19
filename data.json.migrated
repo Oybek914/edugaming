@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "3ba0ff8c-20fb-416d-b7c2-f972a930450c",
+      "email": "aybek12345@gmail.com",
+      "passwordHash": "$2a$10$2RseGVJfxOfq8tqDZHyYDOtDYQcWTh1VHGzeQsHgk.KNvoAa8pgkW",
+      "name": "Aybek Admin",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "role": "admin",
+      "level": "C1",
+      "targetLanguage": "en",
+      "bio": "Platform admin",
+      "profileComplete": true,
+      "createdAt": "2026-12-18T14:14:19.837Z"
+    },
+    {
+      "id": "39f3f6b6-bff5-44b3-87aa-a4927494cdfd",
+      "email": "aybek@gmail.com",
+      "passwordHash": "$2a$10$teKqPz2ddnunB.zBY3eIqOO4gTO01Cb2okeMRdQX8mzfgPRM/RHn2",
+      "name": "aybek",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=aybek%40gmail.com",
+      "role": "user",
+      "level": "A1",
+      "targetLanguage": "en",
+      "bio": "",
+      "profileComplete": true,
+      "createdAt": "2026-12-18T14:15:52.155Z"
+    }
+  ],
+  "progress": {
+    "aybek12345@gmail.com": {
+      "xp": 0,
+      "coins": 0,
+      "levelNum": 1,
+      "streak": 0,
+      "lastLogin": null,
+      "testsCompleted": 0,
+      "gamesPlayed": 0,
+      "correctAnswers": 0,
+      "totalAnswers": 0,
+      "wordsLearned": 0,
+      "lessonsCompleted": [],
+      "achievements": [],
+      "dailyQuests": null,
+      "history": []
+    },
+    "aybek@gmail.com": {
+      "xp": 0,
+      "coins": 0,
+      "levelNum": 1,
+      "streak": 1,
+      "lastLogin": "2026-12-18",
+      "testsCompleted": 0,
+      "gamesPlayed": 0,
+      "correctAnswers": 0,
+      "totalAnswers": 0,
+      "wordsLearned": 0,
+      "lessonsCompleted": [],
+      "achievements": [],
+      "dailyQuests": null,
+      "history": []
+    }
+  }
+}

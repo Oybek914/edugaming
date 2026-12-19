@@ -1,0 +1,94 @@
+[
+ {
+  "id": "english",
+  "icon": "Languages",
+  "color": "from-sky-500 to-blue-600",
+  "title": {
+   "uz": "Ingliz tili",
+   "en": "English",
+   "ru": "Английский",
+   "kk": "Ағылшын тілі"
+  },
+  "desc": {
+   "uz": "Lug‘at, grammatika va amaliy mashqlar",
+   "en": "Vocabulary, grammar and practice",
+   "ru": "Словарь, грамматика и практика",
+   "kk": "Сөздік, грамматика және жаттығу"
+  },
+  "lessons": [
+   "Present Simple",
+   "Daily vocabulary",
+   "Articles",
+   "Reading practice"
+  ]
+ },
+ {
+  "id": "math",
+  "icon": "Calculator",
+  "color": "from-violet-500 to-fuchsia-600",
+  "title": {
+   "uz": "Matematika",
+   "en": "Mathematics",
+   "ru": "Математика",
+   "kk": "Математика"
+  },
+  "desc": {
+   "uz": "Hisoblash, algebra va geometriya",
+   "en": "Arithmetic, algebra and geometry",
+   "ru": "Арифметика, алгебра и геометрия",
+   "kk": "Арифметика, алгебра және геометрия"
+  },
+  "lessons": [
+   "Tez hisoblash",
+   "Kasrlar",
+   "Tenglamalar",
+   "Geometriya"
+  ]
+ },
+ {
+  "id": "informatics",
+  "icon": "Code2",
+  "color": "from-emerald-500 to-teal-600",
+  "title": {
+   "uz": "Informatika",
+   "en": "Informatics",
+   "ru": "Информатика",
+   "kk": "Информатика"
+  },
+  "desc": {
+   "uz": "Algoritmlar va dasturlash asoslari",
+   "en": "Algorithms and coding basics",
+   "ru": "Алгоритмы и основы программирования",
+   "kk": "Алгоритмдер және бағдарламалау негіздері"
+  },
+  "lessons": [
+   "Algoritmlar",
+   "HTML asoslari",
+   "CSS asoslari",
+   "JavaScript"
+  ]
+ },
+ {
+  "id": "logic",
+  "icon": "Brain",
+  "color": "from-amber-500 to-orange-600",
+  "title": {
+   "uz": "Mantiq",
+   "en": "Logic",
+   "ru": "Логика",
+   "kk": "Логика"
+  },
+  "desc": {
+   "uz": "Jumboqlar va fikrlash mashqlari",
+   "en": "Puzzles and thinking exercises",
+   "ru": "Головоломки и упражнения",
+   "kk": "Жұмбақтар мен ойлау жаттығулары"
+  },
+  "lessons": [
+   "Sonlar ketma-ketligi",
+   "Shakllar",
+   "Mantiqiy xulosa",
+   "Topqirlik"
+  ]
+ }
+]
